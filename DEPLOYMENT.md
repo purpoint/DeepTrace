@@ -60,9 +60,7 @@ the lesson is that **the error message named the cause in none of the five
 cases** -- an eleven-second "exited with status 1", and a `socket.gaierror` for
 a database that was merely asleep.
 
-**The Vercel half has not been deployed.** `apps/web/vercel.json` and
-`VITE_API_ORIGIN` are written and type-checked and nothing has run them, which
-is the state the Render half was in before it produced five failures.
+The [public web app](https://deep-trace-ten.vercel.app/) is deployed on Vercel. The [Render health endpoint](https://deeptrace-api-ot29.onrender.com/health) reports database and queue connectivity. The frontend deployment configuration is in `apps/web/vercel.json`.
 
 ---
 
